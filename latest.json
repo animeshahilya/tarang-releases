@@ -1,7 +1,7 @@
 {
-  "versionCode": 85,
-  "versionName": "2.1.5",
-  "apkUrl": "https://github.com/animeshahilya/tarang-releases/releases/download/v2.1.5/app-release.apk",
-  "sha256": "bccb0aafa8e11136bd7571bebbb34b3f2b2f5d93d5257f22d87318dd53198ea6",
-  "notes": "New: Sangeet, songs from JioSaavn with no account and no ads, with favorites, downloads and music that keeps playing. Name this song tells you what a radio station or TV channel is playing. Downloads carry on when the internet drops. The equalizer balances itself, so bass no longer swamps the music. Tarang works the same on mobile data as on Wi-Fi."
+  "versionCode": 86,
+  "versionName": "2.1.6",
+  "apkUrl": "https://github.com/animeshahilya/tarang-releases/releases/download/v2.1.6/app-release.apk",
+  "sha256": "e2978105a8302d05163fc5871d70623df01637dab40ab48e36ffa7221eef6591",
+  "notes": "New in Pravah: videos that wouldn't play are tried again in other ways, 1080p downloads with sound, whole playlist and channel downloads, and backup of subscriptions and history. Also: LibriVox audiobooks, podcast chapters and transcripts, Spotify links, AudioVault audio descriptions, search by voice, headset and keyboard controls, and clearer TalkBack."
 }
