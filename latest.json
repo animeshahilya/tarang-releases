@@ -1,7 +1,7 @@
 {
-  "versionCode": 88,
-  "versionName": "2.1.8",
-  "apkUrl": "https://github.com/animeshahilya/tarang-releases/releases/download/v2.1.8/app-release.apk",
-  "sha256": "1c320493b5f71ff3f16dfe0180aa309231fec0025128fad863f3bb75cd5a797e",
-  "notes": "Tarang now sends an anonymous report in the background when it crashes, freezes or can't play something, so problems get fixed without anyone filing a bug. Nothing about you or what you play is included, and you can turn it off in Settings, About. Sound Zone adds EQ strength, EQ for each pair of headphones, headphone correction suggestions and a short hearing test. Updates install on Android 10 again, and Tarang opens faster. Also: TalkBack fixes on empty Favorites and in the player."
+  "versionCode": 89,
+  "versionName": "2.2",
+  "apkUrl": "https://github.com/animeshahilya/tarang-releases/releases/download/v2.2/app-release.apk",
+  "sha256": "1033e7c02a978f7caf4970127a5aa69990f8aa2fd10d009df3696071aa580f70",
+  "notes": "See what every All India Radio station is playing now, and record or set a reminder for any programme. Sangeet adds Music for your mood, ragas by time of day and Download all. Pravah adds playlists and Watch later, channel groups, hiding channels or words, Jump to highlight, and a second way to play videos when YouTube refuses the first. Voice commands now work in English, Hindi and other Indian languages. Also: many fixes for radio, TV, recordings, downloads and TalkBack, and lighter on the battery."
 }
